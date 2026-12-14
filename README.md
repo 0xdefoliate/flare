@@ -1,8 +1,9 @@
 # flare
 Read Flarum discussions in your Terminal.
 
-**NOTE:** This project is *not* stable by any means, and is in active development.  
-Thus, do not expect a bug-free polished product.
+> ## Archival Notice
+> This project is currently archived and deprioritised in favour of other projects.
+> It may be continued sooner or later.
 
 ## Usage
 
